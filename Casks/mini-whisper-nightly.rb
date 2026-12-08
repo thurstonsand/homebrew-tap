@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "mini-whisper-nightly" do
-  version "0.5.2-nightly-47174977279-e87ea5a"
-  sha256 "dde2db66b8b2175538936c7d5a710c4a0fb36b1aaef59695ed71a3aab5726f4c"
+  version "0.5.2-nightly-48007652342-92a5654"
+  sha256 "e0dea5291c5729f6ec52dae0da6f74abbeedeaecc97438592fff4b3f3999c2ab"
 
   url "https://github.com/thurstonsand/mini-whisper/releases/download/nightly-#{version}/MiniWhisper_#{version}_darwin_arm64.zip"
   name "MiniWhisper Nightly"
