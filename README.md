@@ -7,5 +7,6 @@ Homebrew packages for [Thurston Sandberg](https://github.com/thurstonsand) proje
 ```sh
 brew install thurstonsand/tap/ghosttykit
 brew install thurstonsand/tap/ghosttykit-nightly
+brew install thurstonsand/tap/swb
 brew install thurstonsand/tap/wt
 ```
