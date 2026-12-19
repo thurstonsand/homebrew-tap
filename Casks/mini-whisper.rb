@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "mini-whisper" do
-  version "0.6.0"
-  sha256 "ae6fa032431a57cc258a25c15cf5f15837557d85791f7ebda8c3daaadfb9da76"
+  version "0.7.0"
+  sha256 "386a6017584a7ef8c1d0d7c0cbb25fe9c148e9b40fec4b251f4c5571d044c44e"
 
   url "https://github.com/thurstonsand/mini-whisper/releases/download/v#{version}/MiniWhisper_#{version}_darwin_arm64.zip"
   name "MiniWhisper"
