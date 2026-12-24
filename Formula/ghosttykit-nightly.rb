@@ -1,25 +1,25 @@
 class GhosttykitNightly < Formula
   desc "Ghostty terminal companion toolkit"
   homepage "https://github.com/thurstonsand/ghosttykit"
-  version "0.8.4-dev-50878202267-3bafcd6"
+  version "0.8.5-dev-51111047754-d935d3a"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/thurstonsand/ghosttykit/releases/download/nightly-0.8.4-dev-50878202267-3bafcd6/ghosttykit_0.8.4-dev-50878202267-3bafcd6_darwin_arm64.zip"
-      sha256 "4800a7b684c5cff6b5bfd9edca44dec3eaf01534d8375b64ba1dc83b613f2f73"
+      url "https://github.com/thurstonsand/ghosttykit/releases/download/nightly-0.8.5-dev-51111047754-d935d3a/ghosttykit_0.8.5-dev-51111047754-d935d3a_darwin_arm64.zip"
+      sha256 "86695f4cd1e56fd0ee1fa6c78ee684b63c099b1b672fb30767b6c76298d36160"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/thurstonsand/ghosttykit/releases/download/nightly-0.8.4-dev-50878202267-3bafcd6/ghosttykit_0.8.4-dev-50878202267-3bafcd6_linux_arm64.zip"
-      sha256 "d1ed6f25c72f4b66cdba9dab909eb266723153104e2088a869b041a61675673c"
+      url "https://github.com/thurstonsand/ghosttykit/releases/download/nightly-0.8.5-dev-51111047754-d935d3a/ghosttykit_0.8.5-dev-51111047754-d935d3a_linux_arm64.zip"
+      sha256 "017ee489599a2fc612adbaeff144a8d46b6ba8dce19617753dc8a6a541368bb7"
     else
-      url "https://github.com/thurstonsand/ghosttykit/releases/download/nightly-0.8.4-dev-50878202267-3bafcd6/ghosttykit_0.8.4-dev-50878202267-3bafcd6_linux_amd64.zip"
-      sha256 "93c1e5696efa7ce607a6956932815c9faa5ee5cc6bf7f5bde3140f78ca7f7248"
+      url "https://github.com/thurstonsand/ghosttykit/releases/download/nightly-0.8.5-dev-51111047754-d935d3a/ghosttykit_0.8.5-dev-51111047754-d935d3a_linux_amd64.zip"
+      sha256 "5872d052178f221807ba30976fa04255545ff02a4f1c3c2d3424323d1d6daa9f"
     end
   end
 
@@ -63,7 +63,7 @@ class GhosttykitNightly < Formula
   end
 
   test do
-    assert_match "gty 0.8.4-dev-50878202267-3bafcd6 protocol=", shell_output("#{bin}/gty version")
-    assert_match "ghosttykitd 0.8.4-dev-50878202267-3bafcd6", shell_output("#{bin}/ghosttykitd --version") if OS.mac?
+    assert_match "gty 0.8.5-dev-51111047754-d935d3a protocol=", shell_output("#{bin}/gty version")
+    assert_match "ghosttykitd 0.8.5-dev-51111047754-d935d3a", shell_output("#{bin}/ghosttykitd --version") if OS.mac?
   end
 end
