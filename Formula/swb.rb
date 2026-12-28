@@ -9,8 +9,8 @@ class Swb < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/thurstonsand/agent-switchboard/releases/download/v0.24.0/swb-darwin-arm64"
-      sha256 "1da9e7a5b7fb680912f5dbda2dc172bddbd0c581236e11232b1e91dd9cbd7d47"
+      url "https://github.com/thurstonsand/agent-switchboard/releases/download/v0.25.0/swb-darwin-arm64"
+      sha256 "f0b3c494d379ed21d104f7482713cb395d19092bb9816e9bc567207dcdd9b3d6"
     end
   end
 
@@ -18,8 +18,8 @@ class Swb < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/thurstonsand/agent-switchboard/releases/download/v0.24.0/swb-linux-x64"
-      sha256 "af2e381c566a8dd352a5ed3322555ec724aa7e573c3865b002ad63c1e78b984a"
+      url "https://github.com/thurstonsand/agent-switchboard/releases/download/v0.25.0/swb-linux-x64"
+      sha256 "6c06e263a4c76e9db275f33a1c5b30d1842bd32b0be57b1dc9b2434239ea61a1"
     end
   end
 
